@@ -1,4 +1,4 @@
-# Hi, I'm Varun Tej Kallaganti
+#  VARUN TEJ KALLAGANTI 
 
 Final-year B.Tech Computer Science student at ICFAI Tech Hyderabad (2027), focused on **AI, cloud, and cybersecurity** — especially where they meet: using machine learning to detect and explain security threats.
 
